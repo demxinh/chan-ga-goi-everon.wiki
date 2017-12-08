@@ -10,7 +10,7 @@ Chọn chăn ga gối đệm Everon([https://demxinh.vn/category/chan-ga-goi/cha
 Mùa đông là mùa lên ngôi của những màu rực rỡ như cam, hồng, đỏ, tím… bởi chúng góp phần mang đến cảm giác ấm áp khi ngủ. Những gam màu nóng quyến rũ, lãng mạn này cực kỳ phù hợp với những người **trẻ tuổi**, đặc biệt là những cặp vợ chồng vừa mới cưới. Những màu sắc này không chỉ giúp mang đến sự ấm áp mà còn mang đến cảm giác sạch sẽ, không dễ bị bẩn như những màu trắng, xanh nhạt… được dùng trong mùa hè.
 Dù là chọn màu đỏ sang trọng, ấm áp, quyến rũ, màu cam rực rỡ mãnh liệt hay màu hồng nhẹ nhàng, bồng bềnh... thì bạn cũng đừng quên phối hợp với màu của các thiết bị nội thất trong phòng để tránh bị lệch tông, khiến không gian trở nên rối ren, thiếu sự hài hòa nhất.
 
-![BỘ CHĂN GA EVERON GUARDIAN](https://demxinh.vn/dem/photo/2017/10/4-600x400.png)
+![BỘ CHĂN GA EVERON AS1807](https://demxinh.vn/dem/photo/2017/10/AS-1807-600x400.jpg)
 
 ## 2. Chọn chăn ga gối đệm mùa đông cho người có tuổi
 
